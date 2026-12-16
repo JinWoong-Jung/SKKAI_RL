@@ -5,7 +5,7 @@
 ## 스터디 개요
 
 - **일시:** 매주 토요일 16:00–18:00
-- **주간 학습량:** 1~4주차 강의 2편 + 논문 1편, 5~7주차 강의 2편, 8~10주차 논문 2편, 11주차 논문 1편
+- **주간 학습량:** 1~4주차 강의 2편 + 논문 1편, 5~7주차 강의 2편, 8~10주차 논문 2편
 - **주요 주제:** RLHF, RLVR, LLM post-training 및 관련 강화학습 기법
 - **진행 방식:** 매주 학습 자료와 논문을 나누어 공부하고, 발표와 토론 내용을 기록합니다.
 
@@ -25,7 +25,7 @@
 
 강의 제목은 [RLHF Book의 강의 목록](https://rlhfbook.com/course#extra-resources)에 기재된 제목을 사용했습니다.
 
-5주차(11/07)부터는 매주 강의 2편씩 진행하여 7주차(11/21)에 강의를 마칩니다. 이후 남은 논문 7편을 기존 순서대로 매주 2편씩 진행하며, 마지막 11주차(12/19)에는 논문 1편을 다룹니다.
+5주차(11/07)부터는 매주 강의 2편씩 진행하여 7주차(11/21)에 강의를 마칩니다. 8~10주차에는 논문을 주 2편씩 다룹니다. 8주차에는 DeepSeek-R1과 DAPO를, 9~10주차에는 Dr. GRPO, CISPO, GSPO, PAPO를 배치했습니다.
 
 5주차부터 발표자는 **김하종 → 정진웅 → 이예성 → 김정연 → 박상혁** 순서로 순환합니다. 강의에서 논문으로 넘어갈 때도 순서를 이어갑니다.
 
@@ -182,7 +182,7 @@
       <td align="center">이예성</td>
     </tr>
     <tr>
-      <td align="center" rowspan="2">9주차<br>(12/05)</td>
+      <td align="center" rowspan="2">9주차<br>(12/26)</td>
       <td align="center">Understanding R1-Zero-Like Training: A Critical Perspective (COLM 2025)</td>
       <td align="center">-</td>
       <td align="center"><a href="https://arxiv.org/abs/2503.20783">paper</a></td>
@@ -190,32 +190,24 @@
       <td align="center" rowspan="2"><a href="paper/week-09/">paper/week-09/</a></td>
     </tr>
     <tr>
-      <td align="center">Free Process Rewards without Process Labels (ICML 2025)</td>
+      <td align="center">MiniMax-M1: Scaling Test-Time Compute Efficiently with Lightning Attention (CISPO)</td>
       <td align="center">-</td>
-      <td align="center"><a href="https://arxiv.org/abs/2412.01981">paper</a></td>
+      <td align="center"><a href="https://arxiv.org/abs/2506.13585">paper</a></td>
       <td align="center">박상혁</td>
     </tr>
     <tr>
-      <td align="center" rowspan="2">10주차<br>(12/12)</td>
-      <td align="center">Process Reinforcement through Implicit Rewards (TMLR 2026)</td>
+      <td align="center" rowspan="2">10주차<br>(01/02)</td>
+      <td align="center">Group Sequence Policy Optimization (GSPO)</td>
       <td align="center">-</td>
-      <td align="center"><a href="https://arxiv.org/abs/2502.01456">paper</a></td>
+      <td align="center"><a href="https://arxiv.org/abs/2507.18071">paper</a></td>
       <td align="center">김하종</td>
       <td align="center" rowspan="2"><a href="paper/week-10/">paper/week-10/</a></td>
     </tr>
     <tr>
-      <td align="center">Visual-RFT: Visual Reinforcement Fine-Tuning (ICCV 2025)</td>
-      <td align="center">-</td>
-      <td align="center"><a href="https://arxiv.org/abs/2503.01785">paper</a></td>
-      <td align="center">정진웅</td>
-    </tr>
-    <tr>
-      <td align="center">11주차<br>(12/19)</td>
       <td align="center">Perception-Aware Policy Optimization for Multimodal Reasoning (ICLR 2026)</td>
       <td align="center">-</td>
       <td align="center"><a href="https://arxiv.org/abs/2507.06448">paper</a></td>
-      <td align="center">이예성</td>
-      <td align="center"><a href="paper/week-11/">paper/week-11/</a></td>
+      <td align="center">정진웅</td>
     </tr>
   </tbody>
 </table>
